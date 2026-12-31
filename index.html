@@ -6,7 +6,20 @@
   <meta name="theme-color" content="#ffffff" />
   <meta name="description" content="Krishna Turkane — frontier technology, robotics and venture." />
   <title>Krishna Turkane</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles-v2.css" />
+  <style>
+    .mobile-menu{display:none}
+    @media(max-width:600px){
+      .header nav{display:none!important}
+      .mobile-menu{display:block!important}
+      .hero{display:grid!important;grid-template-columns:minmax(0,1fr) 100px!important;gap:18px 12px!important;padding:36px 0 38px!important}
+      .hero-copy{display:contents!important}
+      .hero h1{grid-column:1;grid-row:1;font-size:clamp(36px,11vw,58px)!important;line-height:1.02!important;margin:0!important}
+      .hero .portrait{grid-column:2;grid-row:1;width:100%!important;justify-self:end}
+      .hero .intro{grid-column:1/-1;grid-row:2;font-size:18px!important;margin:0!important}
+      .hero .text-link{grid-column:1/-1;grid-row:3;justify-self:start}
+    }
+  </style>
 </head>
 <body>
   <header class="header wrap">
